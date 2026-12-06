@@ -1,12 +1,12 @@
 # My Assignments
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=My%20Assignments&fontSize=55&fontAlignY=38&color=0:667eea,100:764ba2&fontColor=ffffff&desc=Data%20Science%20%7C%20R%20%7C%20Applied%20Mathematics&descAlignY=58&descAlign=50" alt="My Assignments banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&text=My%20Assignments&fontSize=55&fontAlignY=38&color=0:667eea,100:764ba2&fontColor=ffffff&desc=Data%20Science%20%7C%20R%20%7C%20Python&descAlignY=60&descSize=18&animation=fadeIn" alt="My Assignments banner" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Jupyter_Notebook-87.1%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook 87.1 percent" />
-  <img src="https://img.shields.io/badge/R-12.9%25-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R 12.9 percent" />
+  <img src="https://img.shields.io/badge/Jupyter_Notebook-87.6%25-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook 87.6 percent" />
+  <img src="https://img.shields.io/badge/R-12.4%25-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R 12.4 percent" />
   <img src="https://img.shields.io/badge/Coursework-Assignments-7C3AED?style=for-the-badge" alt="Coursework assignments" />
 </p>
 
@@ -14,7 +14,7 @@
 
 ## Overview
 
-**My Assignments** documents hands-on coursework in Python and R. The repository includes exploratory data analysis, medical data cleaning, anomaly detection, time-series modeling, matrix computations, linear systems, numerical methods, and statistical visualization.
+**My Assignments** documents hands-on coursework in Python and R. The repository includes exploratory data analysis, medical data cleaning, anomaly detection, time-series modeling, matrix computation, statistics, and R programming exercises.
 
 ## Highlights
 
@@ -22,12 +22,13 @@
 - **Anomaly Detection:** Transaction data exploration and ARIMA/SARIMAX time-series analysis
 - **Applied Mathematics:** Gaussian elimination, Gauss-Jordan elimination, matrix inverses, and finite-difference methods
 - **R Programming:** Base R and `ggplot2` examples using vectors, lists, summary statistics, medical datasets, and visualizations
-- **Learning-Friendly Format:** Well-structured notebooks with code, output, explanations, and coursework examples
+- **Learning-Friendly Format:** Notebooks with code, output, explanations, and coursework examples
 
 ## Repository Contents
 
 | File | Language | Topic |
 |---|---|---|
+| [`AI_Mid_lab (1).ipynb`](AI_Mid_lab%20(1).ipynb) | Python / Jupyter | Artificial intelligence mid-term laboratory work |
 | [`Anomoly_Detection.ipynb`](Anomoly_Detection.ipynb) | Python / Jupyter | Transaction analysis, preprocessing, ARIMA and SARIMAX modeling |
 | [`Applied_Matrix_Analysis.ipynb`](Applied_Matrix_Analysis.ipynb) | Python / Jupyter | Linear systems, matrix inverses, Gauss-Jordan, pivoting, and ODE approximation |
 | [`lab_assignment_03_FA24_BMD_002.ipynb`](lab_assignment_03_FA24_BMD_002.ipynb) | Python / Jupyter | Data science laboratory assignment |
@@ -68,7 +69,7 @@ python -m pip install jupyter numpy pandas matplotlib seaborn scikit-learn stats
 jupyter notebook
 ```
 
-Open the `.ipynb` file you want to explore and run the cells in order. The anomaly-detection notebook may require the original uploaded dataset or an equivalent dataset with compatible columns.
+Open a `.ipynb` file and run the cells in order. Some notebooks may require the original dataset or an equivalent dataset with compatible columns.
 
 ### Run R Scripts
 
@@ -86,7 +87,7 @@ Individual scripts can also be run directly in R or RStudio.
 - Data cleaning and missing-value handling
 - Categorical encoding and exploratory visualization
 - Medical dataset generation and analysis
-- Financial transaction and anomaly-oriented analysis
+- Transaction and anomaly-oriented analysis
 - Linear and time-series modeling
 - Pivoting and numerical stability
 - Gaussian elimination and matrix inversion
@@ -96,8 +97,8 @@ Individual scripts can also be run directly in R or RStudio.
 
 | Language | Repository Percentage |
 |---|---:|
-| Jupyter Notebook | 87.1% |
-| R | 12.9% |
+| Jupyter Notebook | 87.6% |
+| R | 12.4% |
 
 ## Contributing
 
